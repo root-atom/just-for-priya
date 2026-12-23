@@ -19,7 +19,7 @@ Place an original or properly licensed MP3 at `public/audio/romantic-piano.mp3`.
 
 ## Deploy
 
-- **GitHub Pages:** The `main` branch workflow builds and deploys this site automatically. In the repository's **Settings → Pages**, select **GitHub Actions** as the deployment source if it is not already selected. Once the workflow succeeds, the site is available at [https://root-atom.github.io/just-for-priya/](https://root-atom.github.io/just-for-priya/).
+- **GitHub Pages:** As a repository admin, first open **Settings → Pages** and select **GitHub Actions** as the deployment source. After that one-time setup, the workflow builds and deploys on pushes to `main`. The site URL is [https://root-atom.github.io/just-for-priya/](https://root-atom.github.io/just-for-priya/).
 - **Vercel:** Import this project, set the root directory to `priya-surprise`, use `npm run build` as the build command, and `dist` as the output directory.
 - **Netlify:** Create a new site from the repository, set the base directory to `priya-surprise`, the build command to `npm run build`, and the publish directory to `dist`.
 
